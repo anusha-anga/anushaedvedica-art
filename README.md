@@ -20,7 +20,8 @@ I’m seeking **entry-level and junior Data Analyst, Business Analyst, MIS/Repor
 
 ## Featured Projects
 
-### [Retail Sales & Inventory Performance Analysis](https://github.com/anusha-anga/retail-sales-inventory-analysis)
+### Retail Sales & Inventory Performance Analysis
+**[Open Live Project Website](https://anusha-anga.github.io/retail-sales-inventory-analysis/)** · [View GitHub Repository](https://github.com/anusha-anga/retail-sales-inventory-analysis)
 **SQL · Excel/CSV audit · HTML dashboard · Power BI design**
 
 Descriptive analysis of retail sales and inventory data, with an interactive HTML dashboard, documented KPI definitions, data-quality checks, and implementation status. SQL table loading and the Power BI report are not yet complete; the repository clearly documents these limitations.
