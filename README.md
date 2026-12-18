@@ -30,7 +30,8 @@ Descriptive analysis of retail sales and inventory data, with an interactive HTM
 
 Analysed 43,352 tickets across volume, issue type, priority, status, and resolution time. Around 60% of tickets have an unknown priority. The project documents data limitations and recommends validating long recorded resolution times before interpreting them as current service delays.
 
-### [NHS Outpatient Activity & Non-Attendance Analysis](https://github.com/anusha-anga/nhs-outpatient-activity-analysis)
+### NHS Outpatient Activity & Non-Attendance Analysis
+**[Open Live Project Website](https://anusha-anga.github.io/nhs-outpatient-activity-analysis/)** · [View GitHub Repository](https://github.com/anusha-anga/nhs-outpatient-activity-analysis)
 **Power BI · Tableau · Excel**
 
 Analysed outpatient activity and Did Not Attend (DNA) patterns, including provider-level comparisons and interactive dashboards. The project documents overlapping reporting levels, suppressed values, and interpretation limits.
