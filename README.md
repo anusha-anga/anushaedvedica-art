@@ -25,7 +25,8 @@ I’m seeking **entry-level and junior Data Analyst, Business Analyst, MIS/Repor
 
 Descriptive analysis of retail sales and inventory data, with an interactive HTML dashboard, documented KPI definitions, data-quality checks, and implementation status. SQL table loading and the Power BI report are not yet complete; the repository clearly documents these limitations.
 
-### [Help Desk Ticket Analysis](https://github.com/anusha-anga/help-desk-ticket-analysis)
+### Help Desk Ticket Analysis
+**[Open Live Project Website](https://anusha-anga.github.io/help-desk-ticket-analysis/)** · [View GitHub Repository](https://github.com/anusha-anga/help-desk-ticket-analysis)
 **Python · pandas · Matplotlib**
 
 Analysed 43,352 tickets across volume, issue type, priority, status, and resolution time. Around 60% of tickets have an unknown priority. The project documents data limitations and recommends validating long recorded resolution times before interpreting them as current service delays.
