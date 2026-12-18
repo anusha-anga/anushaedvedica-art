@@ -35,7 +35,8 @@ Analysed 43,352 tickets across volume, issue type, priority, status, and resolut
 
 Analysed outpatient activity and Did Not Attend (DNA) patterns, including provider-level comparisons and interactive dashboards. The project documents overlapping reporting levels, suppressed values, and interpretation limits.
 
-### [SuperStore Sales & Profitability Analysis](https://github.com/anusha-anga/superstore-sales-profitability-analysis)
+### SuperStore Sales & Profitability Analysis
+**[Open Live Project Website](https://anusha-anga.github.io/superstore-sales-profitability-analysis/)** · [View GitHub Repository](https://github.com/anusha-anga/superstore-sales-profitability-analysis)
 **Microsoft Excel**
 
 Analysed e-commerce sales, revenue, profitability, regional and product performance, and business KPIs through an Excel workbook and dashboard. Data-quality and reconciliation considerations are documented.
