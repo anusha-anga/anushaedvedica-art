@@ -2,42 +2,47 @@
 
 ### Data Analyst | Business & Operations Analytics
 
-I bring an MBA in Finance and Operations Management and four years of experience in operations and administration. I use data to understand business performance, investigate operational questions, and communicate clear, evidence-based findings.
+MBA in Finance & Operations Management with 4 years of experience in operations and administration. I use data to investigate business questions, measure performance, and communicate evidence-based insights.
 
-I’m building a practical analytics portfolio and seeking **entry-level or junior Data Analyst, Business Analyst, MIS/Reporting Analyst, or Operations Analyst** opportunities.
+I’m seeking **entry-level and junior Data Analyst, Business Analyst, MIS/Reporting Analyst, and Operations Analyst** opportunities.
+
+**[Explore my Analytics Portfolio](https://github.com/anusha-anga/data-analytics-portfolio)** · **[View all repositories](https://github.com/anusha-anga?tab=repositories)**
 
 ## Skills
 
 | Area | Tools and techniques |
 |---|---|
 | SQL | Joins, CTEs, subqueries, window functions, aggregations |
-| Spreadsheets | Excel data cleaning, formulas, PivotTables, KPI reporting, dashboards |
-| BI and visualisation | Power BI, DAX, data modelling; Tableau dashboards, calculated fields, LOD expressions |
+| Excel | Data cleaning, formulas, PivotTables, KPI reporting, dashboards |
+| BI & visualisation | Power BI, DAX, data modelling, Tableau, calculated fields, LOD expressions |
 | Python | pandas, NumPy, Matplotlib, exploratory data analysis |
-| Analysis | Data validation, KPI analysis, trend analysis, business recommendations |
+| Analytics | Data validation, KPI analysis, trend analysis, business recommendations |
 
-## Featured projects
+## Featured Projects
 
-### [NHS Outpatient Activity & Non-Attendance Analysis](https://github.com/anushaedvedica-art/nhs-outpatient-activity-analysis)
-**Power BI · Tableau · Excel**
+### [Retail Sales & Inventory Performance Analysis](https://github.com/anusha-anga/retail-sales-inventory-analysis)
+**SQL · Excel/CSV audit · HTML dashboard · Power BI design**
 
-Analysed outpatient activity and Did Not Attend (DNA) patterns, with provider-level comparisons and interactive dashboards. The project documents reporting-level overlaps, suppressed values, and other interpretation limits.
+Descriptive analysis of retail sales and inventory data, with an interactive HTML dashboard, documented KPI definitions, data-quality checks, and implementation status. SQL table loading and the Power BI report are not yet complete; the repository clearly documents these limitations.
 
-### [Help Desk Ticket Analysis](https://github.com/anushaedvedica-art/help-desk-ticket-analysis)
+### [Help Desk Ticket Analysis](https://github.com/anusha-anga/help-desk-ticket-analysis)
 **Python · pandas · Matplotlib**
 
-Explored 43,352 help desk tickets, including ticket volume, issue type, priority, status, and resolution time. The analysis highlights that about 60% of tickets have an unknown priority and recommends validating the unusually long recorded resolution times before treating them as current service delays.
+Analysed 43,352 tickets across volume, issue type, priority, status, and resolution time. Around 60% of tickets have an unknown priority. The project documents data limitations and recommends validating long recorded resolution times before interpreting them as current service delays.
 
-### [SuperStore Sales & Profitability Analysis](https://github.com/anushaedvedica-art/superstore-sales-profitability-analysis)
+### [NHS Outpatient Activity & Non-Attendance Analysis](https://github.com/anusha-anga/nhs-outpatient-activity-analysis)
+**Power BI · Tableau · Excel**
+
+Analysed outpatient activity and Did Not Attend (DNA) patterns, including provider-level comparisons and interactive dashboards. The project documents overlapping reporting levels, suppressed values, and interpretation limits.
+
+### [SuperStore Sales & Profitability Analysis](https://github.com/anusha-anga/superstore-sales-profitability-analysis)
 **Microsoft Excel**
 
-Reviewed e-commerce sales, profitability, regional and product performance, and business KPIs through an Excel analysis and dashboard. The project also documents data-quality and reconciliation items.
-
-[Browse my portfolio repositories](https://github.com/anushaedvedica-art?tab=repositories) · [Portfolio overview](https://github.com/anushaedvedica-art/data-analytics-portfolio)
+Analysed e-commerce sales, revenue, profitability, regional and product performance, and business KPIs through an Excel workbook and dashboard. Data-quality and reconciliation considerations are documented.
 
 ## Education
 
 - **MBA, Finance & Operations Management** — 2024
 - **Bachelor of Commerce (B.Com)** — 2021
 
-I’m interested in opportunities where I can combine analytical skills with my operations background to support better business decisions. Feel free to connect with me here on GitHub.
+I’m interested in roles where I can combine analytical skills and operations experience to support business decisions. Thank you for visiting my profile.
